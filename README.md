@@ -10,3 +10,10 @@ Saya bertanggung jawab pada kualitas pemrograman dasar dengan dibekali [sertifik
 Saya juga memiliki gelar Student di Universitas Tadulako sejak 2024.<br>
 
 Jika kamu tertarik untuk berkenalan denganku, silakan ikuti akun [Instagram](https://www.instagram.com/gabrielkristofan?igsi=MTR5MGJ1a3l1NnV6aA==)ku ya.
+
+<p align="left">
+<a href="https://github.com/justyougks07">
+  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=penuliscode&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
+  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=penuliscode&layout=compact&theme=algolia"/>
+</a>
+</p>
